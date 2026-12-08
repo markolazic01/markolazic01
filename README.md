@@ -2,7 +2,7 @@ Ethereum protocol developer and smart contract engineer, based in Belgrade. I wo
 
 ### Open source contributions
 
-- [ethereum/EIPs](https://github.com/ethereum/EIPs/pull/12589): Ethereum Improvement Proposals, added EIP-8457
+- [ethereum/EIPs](https://github.com/ethereum/EIPs/pull/12589): Ethereum Improvement Proposals, [added EIP-8457](https://github.com/ethereum/EIPs/pull/12589)
 - [beacon-APIs](https://github.com/ethereum/beacon-APIs): Ethereum Beacon Node API specification ([7 contributions](https://github.com/ethereum/beacon-APIs/pulls?q=is%3Apr+author%3Amarkolazic01+is%3Amerged))
 - [Lodestar](https://github.com/ChainSafe/lodestar): Ethereum consensus client in TypeScript and Zig, including the ePBS builder ([60+ contributions](https://github.com/ChainSafe/lodestar/pulls?q=is%3Apr+author%3Amarkolazic01+is%3Amerged))
 - [zeam](https://github.com/blockblaz/zeam): Ethereum Lean client in Zig ([6 contributions](https://github.com/blockblaz/zeam/pulls?q=is%3Apr+author%3Amarkolazic01+is%3Amerged))
@@ -26,4 +26,4 @@ Ethereum protocol developer and smart contract engineer, based in Belgrade. I wo
 - [The Usage of EIP2098 - Digital Signature Compact Representation](https://medium.com/nima-enterprises/the-usage-of-eip2098-digital-signature-compact-representation-a59cd9369eae) — Medium article
 - [EPF 7 - Final Update](https://hackmd.io/@lqzic/epf-7-final-update) — Ethereum Protocol Fellowship report
 
-[LinkedIn](https://www.linkedin.com/in/markolazic01) · [X](https://x.com/1qzic)
+[X](https://x.com/1qzic) · [LinkedIn](https://www.linkedin.com/in/markolazic01)
